@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+    <section>
+
+        <button onclick="document.querySelector('header h1').style.backgroundColor = 'lightgreen';">Highlight Header</button>
+        <button onclick="document.querySelector('footer p').style.backgroundColor = 'Red';">Highlight Footer</button>
+        <button onclick="document.querySelector('header h1').style.backgroundColor = 'transparent'; document.querySelector('footer p').style.backgroundColor = 'transparent';">Clear Highlights</button>
+
+        <p>This is a sample paragraph in the main section of the webpage.</p>
+<p>Today is <span id="dayOfWeek"></span>.</p>
+
+
+    <label for="nameInput"> The sum of: </label>
+<input id = "FirstNumber" type="number">
+<label for ="nameInput"> and </label>
+<input id = "SecondNumber" type="number">
+<button onclick="displayGreeting()">Submit</button>
+<p id="outputArea"></p>
+
+
+<p id="demo1"></p>
+
+
+          </section>
+
+    <footer> 
+        <p>Merry Christmas!</p>
+    </footer>
+
+<script>
+function displayGreeting() {
+    let x = parseFloat(document.getElementById("FirstNumber").value);
+    let y = parseFloat(document.getElementById("SecondNumber").value);
+    let sum = x + y;
+
+    document.getElementById("demo1").innerHTML = "The sum is " + sum;
+}
+
+  const d = new Date();
+  const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  let dayName = days[d.getDay()];
+  document.getElementById("dayOfWeek").innerHTML = dayName;
+</script>
+
+
+</body>
+</html>
